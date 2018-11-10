@@ -36,3 +36,15 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 15. Click apply at the bottom of the inspector, then drag the level_0_foreground.png sprite into the Tile Palette
 16. You will be prompted to save your new tile assets into a location
 17. We are saving our tile assets as Level_0 (or Ground) in Sprites > Tilemap > Tiles
+
+Note: 
+From here on anything consisting of setting or changing something usually refers to a property field in the inspector window when a specific object or item is selected from the hierarchy or project window
+
+**Parallax**
+1. Create a tile map for each depth like foreground, mid-ground, and background
+2. Paint your tiles and set the Z depth upward for layers meant to be farther away
+3. Change the camera's projection to perspective
+
+**Animated Tiles**
+1. Download 2D extras zip file from the following link: http://github.com/Unity-Technologies/2d-extras
+2. Extract the zip file and drag the Assets folder within it to our Tilemap folder
