@@ -1,13 +1,33 @@
 # **Introduction**
 The 2D Platformer Prototype is a sandbox for learning the required skills to build Remi, and it will serve as a skeleton from which real 2D platform games can come to life. The prototype shall contain the fundamental building blocks to create a minimum viable product such as scene transition, level design, basic character movement and more. In order to help new contributors get on board quickly, we have laid out each essential feature into a list of steps to cut straight to the chase. The order of sections do not have to be in the order demonstrated below, and not all steps are necessary. However, sticking to the script is recommended to get up to speed as quickly as possible. You are only expected to understand Git at this point. Good luck!
 
-Getting Started
-1. Download and install the latest version Unity from the following link: https://store.unity.com/download
-2. Click on the Unity app to open Unity
-3. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
-4. Go to the layout tab in the top right and choose Tall
-5. Go to the Project window's menu and choose single column
-6. Got to the window tab on the top and choose Tile Palette window
-7. Drag the new window and arrange the work space to view the Tile Palette, Scene, Game, Project, and Inspector windows
+**Getting Started**
+01. Download and install the latest version Unity from the following link: https://store.unity.com/download
+02. Click on the Unity app to open Unity
+03. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
+04. Go to the layout tab in the top right and choose Tall
+05. Go to the Project window's menu and choose single column
+06. Got to the window tab on the top and choose Tile Palette window
+07. Arrange the work space to view the Tile Palette, Hierarchy, Game, Project, and Inspector windows
 
-Tile Map
+**Import Assets**
+01. Import your artwork assets
+02. Take a peek at how we organized our assets, or choose your own structure if you are comfortable with a different style
+
+**Tile Map**
+01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
+02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
+03. As an example, we named out first tile map Foreground_Tilemap
+03. Create a new palette: Tile Palette > Create New Palette > Choose a name and select Create
+04. You will be prompted to choose a location to save the new palette
+05. We are saving our palettes as Sprites > Tilemap > Palettes
+06. We must now add a sliced image from the Project window into the Tile Palette
+07. As an example, our first image is stored in Sprites > Environment > Levels > Level_0 > level_0_foreground.png
+08. Select the image, then go to the Sprite Mode field in the Inspector and change it from Single to Multiple
+09. Select apply at the bottom of the Inspector
+10. Open the Sprite Editor in the Inspector
+11. Select the Slice tab in the Sprite Editor to open the Slice panel and choose:
+    * Type: Grid by Cell Size
+    * Width: Depends on the tile you created, our first example is 64 pixels
+    * Height: Depends on the tile you created, our first example is 64 pixels
+12. Keep everything else default and click Slice. The Slice panel will close, then click apply in the Sprite Editor
