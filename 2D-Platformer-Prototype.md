@@ -28,8 +28,8 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 10. Open the Sprite Editor in the Inspector
 11. Select the Slice tab in the Sprite Editor to open the Slice panel and choose:
     * Type: Grid by Cell Size
-    * Width: Depends on the tile you created, our first example is 64 pixels
-    * Height: Depends on the tile you created, our first example is 64 pixels
+    * Width: Depends on the tile you created. Our first example is 64 pixels
+    * Height: Depends on the tile you created. Our first example is 64 pixels
 12. Keep everything else default and click Slice. The Slice panel will close, then click apply in the Sprite Editor
 13. The level_0_foreground.png sprite will now contain the sliced images within it
 14. Change the Pixels Per Unit in the Inspector to match the size of the sliced images, for example 64 pixels in our case
@@ -38,7 +38,7 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 17. We are saving our tile assets as Level_0 (or Ground) in Sprites > Tilemap > Tiles
 
 Note: 
-From here on anything consisting of setting or changing something usually refers to a property field in the inspector window when a specific object or item is selected from the hierarchy or project window
+From here on, anything consisting of setting or changing something usually refers to a property field in the inspector window, when a specific object or item is selected from the hierarchy or project window
 
 **Parallax**
 1. Create a tile map for each depth like foreground, mid-ground, and background
@@ -54,6 +54,6 @@ From here on anything consisting of setting or changing something usually refers
 6. Select the animated tile in the project window and set the number of frames for the desired animated tile in the 
    'Number of Animated' field
 7. An array of sprite holders will appear in which you must drag in each individual frame of the sliced sprite sheet
-8. Now create a new palette and drag the animated tile into it, our example is Sprites > Tilemap > Palettes > Animated 
+8. Now create a new palette and drag the animated tile into it. Our example is Sprites > Tilemap > Palettes > Animated 
    Objects. Note that only one animate tile is dropped in and not the sprite sheet containing all sliced images
 
