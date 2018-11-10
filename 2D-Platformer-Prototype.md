@@ -57,3 +57,5 @@ From here on, anything consisting of setting or changing something usually refer
 8. Now create a new palette and drag the animated tile into it. Our example is Sprites > Tilemap > Palettes > Animated 
    Objects. Note that only one animate tile is dropped in and not the sprite sheet containing all sliced images
 
+
+
