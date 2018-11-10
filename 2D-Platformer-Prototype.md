@@ -48,3 +48,12 @@ From here on anything consisting of setting or changing something usually refers
 **Animated Tiles**
 1. Download 2D extras zip file from the following link: http://github.com/Unity-Technologies/2d-extras
 2. Extract the zip file and drag the Assets folder within it to our Tilemap folder
+3. Import your sprite sheets into a designated folder. Our example is in Sprites > Environment > Animated_Tiles
+4. Slice your sprite sheets accordingly
+5. Create a new Animated Tile in Sprites > Tilemap > Tiles > Animated_Objects (or whatever name you prefer)
+6. Select the animated tile in the project window and set the number of frames for the desired animated tile in the 
+   'Number of Animated' field
+7. An array of sprite holders will appear in which you must drag in each individual frame of the sliced sprite sheet
+8. Now create a new palette and drag the animated tile into it, our example is Sprites > Tilemap > Palettes > Animated 
+   Objects. Note that only one animate tile is dropped in and not the sprite sheet containing all sliced images
+
