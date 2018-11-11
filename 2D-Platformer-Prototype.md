@@ -60,3 +60,11 @@ From here on, anything consisting of setting or changing something usually refer
 **Brushes**
 1. For some objects, it would be best to use them as prefab brushes, so create a folder called Brushes
 2. Create a prefab brush in the project window and put it in the Brushes folder, so Sprites > Tilemap > Brushes
+3. Select the item you want to make a prefab brush, in our case a key, and slice it as you would with a tile
+4. Select the first sliced image and drag it into the hierarchy window, then drag it back into the project window to turn 
+   it into a prefab
+5. You can delete the the image from the hierarchy window
+6. Create a new folder called Prefabs and place the new prefab inside
+7. Select the prefab, then set the size property to 1 and drag the prefab into the Element 0 property which only appears 
+   after setting the size
+8. You should now be able to choose the new brush in the Tile Palette window at the bottom where it says Default Brush
