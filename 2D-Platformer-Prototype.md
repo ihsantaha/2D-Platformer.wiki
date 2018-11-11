@@ -93,4 +93,11 @@ I noticed strange grid lines appearing on certain levels like every five grids, 
 7. Resize the Box Collider edges as necessary
 
 **Player Script**
+TBA
 
+**Cinemachine**
+1. Window > Package Manager > All > Cinemachine > Install
+2. Cinemachine should appear above as a tab next to the Window tab
+3. Cinemachine > Create Virtual Camera
+4. Rename the camera in the Hierarchy window to CM Follow Camera
+5. Drop the Player object from the Hierarchy window to the Follow property of the new camera
