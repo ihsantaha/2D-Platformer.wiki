@@ -86,5 +86,7 @@ I noticed strange grid lines appearing on certain levels like every five grids, 
 **Setup**
 1. Slice all of your character's images as we did with for the tile palettes
 2. Create an empty object in the hierarchy (shortcut = Ctrl + Shift + N)
-3. Rename it to Player and drag the first image of your idle sprite sheet
+3. Rename it to Player and drag the first image of your idle sprite sheet into the player object
+4. Create a folder called Scripts in the Project window
+5. Create a script called Player in the Scripts folder
 
