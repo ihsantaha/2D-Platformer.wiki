@@ -37,6 +37,12 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 16. You will be prompted to save your new tile assets into a location
 17. We are saving our tile assets as Level_0 (or Ground) in Sprites > Tilemap > Tiles
 
+**Tilemap Collision**
+1. Add a Tilemap Collider 2D and Composite Collider 2D component to your desired tile map
+2. If no Rigidbody 2D component is already available, add one and set the Body Type property to 
+   Kinematic
+3. Check the Tilemap Collider 2D's 'Used By Composite' property 
+
 Note: 
 From here on, anything consisting of setting or changing something usually refers to a property field in the inspector window, when a specific object or item is selected from the hierarchy or project window
 
