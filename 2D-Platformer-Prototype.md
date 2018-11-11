@@ -85,7 +85,7 @@ From here on, anything consisting of setting or changing something usually refer
 
 **Note About Pixel Issues**
 
-I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I did not have to the two latter options, but I did have to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
+I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I had to use the first and last options, and I had to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
  
 # Character
 **Setup**
