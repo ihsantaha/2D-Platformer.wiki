@@ -16,7 +16,7 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 01. Import your artwork assets
 02. Take a peek at how we organized our assets, or choose your own structure if you are comfortable with a different style
 
-# Environment Setup
+# Level Design
 **Tilemap**
 01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
 02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
@@ -82,6 +82,9 @@ From here on, anything consisting of setting or changing something usually refer
 
 I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I did not have to the two latter options, but I did have to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
  
-# Character Setup
-**Smooth Pixels**
+# Character
+**Setup**
 1. Slice all of your character's images as we did with for the tile palettes
+2. Create an empty object in the hierarchy (shortcut = Ctrl + Shift + N)
+3. Rename it to Player and drag the first image of your idle sprite sheet
+
