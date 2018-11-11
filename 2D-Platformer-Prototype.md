@@ -128,4 +128,5 @@ explanation to our code. This may be updated however.
    endpoint to the other animation state you wish to transition to
 5. Create a float, Boolean, trigger, etc under the Parameters tab of the Animator window and use them to create conditions 
    in the Inspector when a transition arrow is selected
-6. The rest must be learned through the code sample
+6. Select the animations in the Project window to edit features in the Inspector like Has Exit Time and Transition Time
+7. The rest must be learned through the code sample
