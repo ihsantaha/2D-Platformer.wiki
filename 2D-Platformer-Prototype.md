@@ -48,7 +48,8 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 4. A player can get stuck to a wall while in mid-air due to friction. To avoid this, create a new folder called Materials 
    in the Project window, then create a new Physics 2D material with any name you prefer. We recommend you use the same
    name as the tile map layer you are going to collide with
-5. Set the friction property of the material to 0, then drop it into the tile map's Material property
+5. Set the friction property of the material to 0, then drop it into the tile map's Rigid Body 2D component's Material 
+   property
 
 Note: 
 From here on, anything consisting of setting or changing something usually refers to a property field in the inspector window, when a specific object or item is selected from the hierarchy or project window
