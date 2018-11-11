@@ -57,5 +57,6 @@ From here on, anything consisting of setting or changing something usually refer
 8. Now create a new palette and drag the animated tile into it. Our example is Sprites > Tilemap > Palettes > Animated 
    Objects. Note that only one animate tile is dropped in and not the sprite sheet containing all sliced images
 
-
-
+**Brushes**
+1. For some objects, it would be best to use them as prefab brushes, so create a folder called Brushes
+2. Create a prefab brush in the project window and put it in the Brushes folder, so Sprites > Tilemap > Brushes
