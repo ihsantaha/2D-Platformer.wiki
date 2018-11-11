@@ -1,4 +1,6 @@
-# **Introduction**
+# Introduction
+**Summary**
+
 The 2D Platformer Prototype is a sandbox for learning the required skills to build Remi, and it will serve as a skeleton from which real 2D platform games can come to life. The prototype shall contain the fundamental building blocks to create a minimum viable product such as scene transition, level design, basic character movement and more. In order to help new contributors get on board quickly, we have laid out each essential feature into a list of steps to cut straight to the chase. The order of sections do not have to be in the order demonstrated below, and not all steps are necessary. However, sticking to the script is recommended to get up to speed as quickly as possible. You are only expected to understand Git at this point. Good luck!
 
 **Getting Started**
@@ -14,6 +16,7 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 01. Import your artwork assets
 02. Take a peek at how we organized our assets, or choose your own structure if you are comfortable with a different style
 
+# Environment
 **Tile Map**
 01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
 02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
@@ -74,3 +77,5 @@ From here on, anything consisting of setting or changing something usually refer
 7. Select the prefab, then set the size property to 1 and drag the prefab into the Element 0 property which only appears 
    after setting the size
 8. You should now be able to choose the new brush in the Tile Palette window at the bottom where it says Default Brush
+
+# Character
