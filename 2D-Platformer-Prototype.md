@@ -17,7 +17,7 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 02. Take a peek at how we organized our assets, or choose your own structure if you are comfortable with a different style
 
 # Environment
-**Tile Map**
+**Tilemap**
 01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
 02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
 03. As an example, we named out first tile map Foreground_Tilemap
@@ -79,3 +79,5 @@ From here on, anything consisting of setting or changing something usually refer
 8. You should now be able to choose the new brush in the Tile Palette window at the bottom where it says Default Brush
 
 # Character
+**Setup**
+1. Slice all of your characters images as we did with for the tile palettes
