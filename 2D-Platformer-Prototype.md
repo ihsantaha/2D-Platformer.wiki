@@ -45,6 +45,10 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 2. A Rigidbody 2D component will become available after adding the Composite Collider. Set its Body Type property to 
    Static
 3. Check the Tilemap Collider 2D's 'Used By Composite' property to collide only with the tile map's surface
+4. A player can get stuck to a wall while in mid-air due to friction. To avoid this, create a new folder called Materials 
+   in the Project window, then create a new Physics 2D material with any name you prefer. We recommend you use the same
+   name as the tile map layer you are going to collide with
+5. Set the friction property of the material to 0, then drop it into the tile map's Material property
 
 Note: 
 From here on, anything consisting of setting or changing something usually refers to a property field in the inspector window, when a specific object or item is selected from the hierarchy or project window
