@@ -98,7 +98,8 @@ I noticed strange grid lines appearing on certain levels like every five grids, 
 7. Resize the Box Collider edges as necessary
 
 **Player Script**
-TBA
+Actual code will not be explained here, rather in the scripts them selves as we try to provide efficient but comprehensive
+explanation to our code. This may be updated however.
 
 **Cinemachine**
 1. Window > Package Manager > All > Cinemachine > Install
@@ -106,3 +107,13 @@ TBA
 3. Cinemachine > Create Virtual Camera
 4. Rename the camera in the Hierarchy window to CM Follow Camera
 5. Drop the Player object from the Hierarchy window to the Follow property of the new camera
+
+**Player Animation**
+1. Window > Animation
+2. Select the sprite in the Player object in the Hierarchy window
+3. In the Animation window, Click on Create
+4. You will be prompted to store the animation in folder. We chose Sprites > Characters > Player > Animations
+5. An Animator component will be added to the sprite in the Player object and the Animation window will have Idle selected
+6. Drop the Idle sprite sheet's sliced images in the Animation window
+7. Choose a sample (frames per second), hit the record button in the Animation window (the sprite must be selected), then
+   click on play and stop after all frames are run through. The animation should be saved now
