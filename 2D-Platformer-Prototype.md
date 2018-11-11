@@ -78,6 +78,9 @@ From here on, anything consisting of setting or changing something usually refer
    after setting the size
 8. You should now be able to choose the new brush in the Tile Palette window at the bottom where it says Default Brush
 
+**Note About Pixel Issues**
+I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I did not have to the two latter options, but I did have to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
+ 
 # Character
 **Setup**
-1. Slice all of your characters images as we did with for the tile palettes
+1. Slice all of your character's images as we did with for the tile palettes
