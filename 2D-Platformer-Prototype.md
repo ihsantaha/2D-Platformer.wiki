@@ -89,4 +89,8 @@ I noticed strange grid lines appearing on certain levels like every five grids, 
 3. Rename it to Player and drag the first image of your idle sprite sheet into the player object
 4. Create a folder called Scripts in the Project window
 5. Create a script called Player in the Scripts folder
+6. Add a Rigidbody 2D and Box Collider 2D component to the player object in the Inspector
+7. Resize the Box Collider edges as necessary
+
+**Player Script**
 
