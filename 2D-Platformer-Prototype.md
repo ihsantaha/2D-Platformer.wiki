@@ -1,7 +1,9 @@
 # Introduction
 **Summary**
 
-The 2D Platformer Prototype is a sandbox for learning the required skills to build Remi, and it will serve as a skeleton from which real 2D platform games can come to life. The prototype shall contain the fundamental building blocks to create a minimum viable product such as scene transition, level design, basic character movement and more. In order to help new contributors get on board quickly, we have laid out each essential feature into a list of steps to cut straight to the chase. The order of sections do not have to be in the order demonstrated below, and not all steps are necessary. However, sticking to the script is recommended to get up to speed as quickly as possible. You are only expected to understand Git at this point. Good luck!
+The 2D Platformer Prototype is a sandbox for learning the required skills to build a 2D Platformer engine, and it will serve as a skeleton from which real 2D platform games can come to life. The prototype shall contain the fundamental building blocks to create a minimum viable product such as scene transition, level design, basic character movement and more. In order to help new contributors get on board quickly, I have laid out each essential feature into a list of steps to cut straight to the chase. The order of sections do not have to be in the order demonstrated below, and not all steps are necessary. However, sticking to the script is recommended to get up to speed as quickly as possible. You are only expected to understand Git at this point. Good luck!
+
+The following is a living Unity documentation source for solutions to most common problems of game engines: 
 
 **Getting Started**
 01. Download and install the latest version Unity from the following link: https://store.unity.com/download
@@ -14,34 +16,34 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 
 **Import Assets**
 01. Import your artwork assets
-02. Take a peek at how we organized our assets, or choose your own structure if you are comfortable with a different style
+02. Take a peek at how the assets are organized, or choose your own structure if you are comfortable with a different style
 
 # Level Design
 **Tilemap**
 01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
 02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
-03. As an example, we named out first tile map Foreground_Tilemap
+03. As an example, see the first tile map Foreground_Tilemap
 03. Create a new palette: Tile Palette > Create New Palette > Choose a name and select Create
 04. You will be prompted to choose a location to save the new palette
-05. We are saving our palettes as Sprites > Tilemap > Palettes
-06. We must now add a sliced image from the Project window into the Tile Palette
-07. As an example, our first image is stored in Sprites > Environment > Levels > Level_0 > level_0_foreground.png
+05. Save your palettes as Sprites > Tilemap > Palettes
+06. You must now add a sliced image from the Project window into the Tile Palette
+07. As an example, the first image is stored in Sprites > Environment > Levels > Level_0 > level_0_foreground.png
 08. Select the image, then go to the Sprite Mode field in the Inspector and change it from Single to Multiple
 09. Select apply at the bottom of the Inspector
 10. Open the Sprite Editor in the Inspector
 11. Select the Slice tab in the Sprite Editor to open the Slice panel and choose:
     * Type: Grid by Cell Size
-    * Width: Depends on the tile you created. Our first example is 64 pixels
-    * Height: Depends on the tile you created. Our first example is 64 pixels
+    * Width: Depends on the tile you created. The first example is 64 pixels
+    * Height: Depends on the tile you created. The first example is 64 pixels
 12. Keep everything else default and click Slice. The Slice panel will close, then click apply in the Sprite Editor
 13. The level_0_foreground.png sprite will now contain the sliced images within it
 14. Change the Pixels Per Unit in the Inspector to match the size of the sliced images, for example 64 pixels in our case
 15. Click apply at the bottom of the inspector, then drag the level_0_foreground.png sprite into the Tile Palette
 16. You will be prompted to save your new tile assets into a location
-17. We are saving our tile assets as Level_0 (or Ground) in Sprites > Tilemap > Tiles
+17. Save the tile assets as Level_0 (or Ground) in Sprites > Tilemap > Tiles
 
 **Tilemap Collision**
-1. Add a Tilemap Collider 2D and Composite Collider 2D component (to your desired tile map
+1. Add a Tilemap Collider 2D and Composite Collider 2D component (to your desired tile map)
 2. A Rigidbody 2D component will become available after adding the Composite Collider. Set its Body Type property to 
    Static
 3. Check the Tilemap Collider 2D's 'Used By Composite' property to collide only with the tile map's surface
@@ -84,7 +86,6 @@ From here on, anything consisting of setting or changing something usually refer
 8. You should now be able to choose the new brush in the Tile Palette window at the bottom where it says Default Brush
 
 **Note About Pixel Issues**
-
 I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I had to use the first and last options, and I had to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
 UPDATE (9/8/2020) : Use Orthographic View
  
