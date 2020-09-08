@@ -9,7 +9,7 @@ The 2D Platformer Prototype is a sandbox for learning the required skills to bui
 03. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
 04. Go to the layout tab in the top right and choose Tall
 05. Go to the Project window's menu and choose single column
-06. Got to the window tab on the top and choose Tile Palette window
+06. Go to the window tab on the top and choose Tile Palette window
 07. Arrange the work space to view the Tile Palette, Hierarchy, Game, Project, and Inspector windows
 
 **Import Assets**
@@ -86,6 +86,7 @@ From here on, anything consisting of setting or changing something usually refer
 **Note About Pixel Issues**
 
 I noticed strange grid lines appearing on certain levels like every five grids, and other lines that appear when you move or zoom in/out of the scene. Most answers online will say go to Edit > Project Settings > Quality and turn Ant Aliasing off. Sometimes you may want to turn them off for different quality levels to be on the safe side. Other answers involve more complicated methods, and one even includes creating a new material with default settings but pixel snap turned on. I had to use the first and last options, and I had to turn the Filter Mode property of my images to Point. Just be cautious of all these methods as a combination may be required for best results.
+UPDATE (9/8/2020) : Use Orthographic View
  
 # Character Interaction
 **Setup**
